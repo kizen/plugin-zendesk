@@ -1,9 +1,11 @@
 {
   "name": "Zendesk Integration",
   "api_name": "zendesk",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Manage Zendesk support tickets from Kizen agentic workflows.",
   "categories": ["customer_service_support"],
+  "is_beta": false,
+  "support_type": "community",
   "agentic_description": "Integrates with Zendesk to manage support tickets from Kizen agentic workflows.",
   "published": true,
   "release_branches": ["main"],
